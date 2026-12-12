@@ -1,5 +1,6 @@
 export default function TextAreaField({
   label,
+  name,
   required,
   value,
   onChange,
@@ -13,6 +14,7 @@ export default function TextAreaField({
         {required && <span className="required-star">*</span>}
       </label>
       <textarea
+        name={name}
         value={value}
         placeholder={placeholder}
         onChange={(e) => onChange(e.target.value)}

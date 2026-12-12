@@ -1,11 +1,11 @@
-export default function SelectField({ label, required, value, onChange, error, options }) {
+export default function SelectField({ label, name, required, value, onChange, error, options }) {
   return (
     <div className={`field ${error ? 'has-error' : ''}`}>
       <label>
         {label}
         {required && <span className="required-star">*</span>}
       </label>
-      <select value={value} onChange={(e) => onChange(e.target.value)}>
+      <select name={name} value={value} onChange={(e) => onChange(e.target.value)}>
         <option value="" disabled>
           Select an option
         </option>

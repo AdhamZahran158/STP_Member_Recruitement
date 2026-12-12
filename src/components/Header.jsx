@@ -1,17 +1,9 @@
-import logo from '../assets/logo.png'
+import logo from '../assets/STP.jpg'
 
 export default function Header() {
   return (
-    <>
-      <div className="header">
-        <img src={logo} alt="STP Logo" />
-        <span className="header-title">Steps Towards Progress</span>
-      </div>
-
-      <div className="hero">
-        <h1>Welcome to</h1>
-        <h2>Member Recruitment '27</h2>
-      </div>
-    </>
+    <header className="header" aria-label="STP Members Recruitment">
+      <img src={logo} alt="STP logo" />
+    </header>
   )
 }

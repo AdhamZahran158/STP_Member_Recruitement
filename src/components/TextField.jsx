@@ -1,5 +1,6 @@
 export default function TextField({
   label,
+  name,
   required,
   value,
   onChange,
@@ -14,6 +15,7 @@ export default function TextField({
         {required && <span className="required-star">*</span>}
       </label>
       <input
+        name={name}
         type={type}
         value={value}
         placeholder={placeholder}

@@ -36,7 +36,7 @@ export default function SuccessScreen({
       </h2>
 
       <p>
-        Your application for STP Board Recruitment '27 has
+        Your application for the STP Members Recruitment Campaign has
         been submitted successfully. Our team will review your
         responses and get back to you soon. Good luck!
       </p>
