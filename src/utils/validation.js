@@ -7,6 +7,7 @@ const COMMITTEES = [
   'GRAPHIC_DESIGN', 'MARKETING', 'PHOTOGRAPHY', 'VIDEO_EDITING',
   'STARTUPS', 'ROBOTICS', 'PERSONAL_DEVELOPMENT', 'FILM_MAKING',
   'SUPPLY_CHAIN', 'DCR', 'FRONTEND', 'BACKEND', 'PEOPLE_AND_CULTURE', 'QUALITY_CONTROL',
+  'EMBEDDED_FIRMWARE', 'EMBEDDED_AI', 'AGENTIC_AI',
 ]
 
 const requiredText = (label) => Yup.string().trim().required(`${label} is required`)

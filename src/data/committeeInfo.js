@@ -40,10 +40,18 @@ export const committeeGroups = [
     ],
   },
   {
-    title: 'P&D',
+    title: 'People and Development (P&D)',
     committees: [
       { id: 'PEOPLE_AND_CULTURE', label: 'People & Culture (P&C)' },
       { id: 'QUALITY_CONTROL', label: 'Quality Control (QC)' },
+    ],
+  },
+  {
+    title: 'Technical Team',
+    committees: [
+      { id: 'EMBEDDED_FIRMWARE', label: 'Embedded Firmware Committee' },
+      { id: 'EMBEDDED_AI', label: 'Embedded AI Committee' },
+      { id: 'AGENTIC_AI', label: 'Agentic AI Committee' },
     ],
   },
 ]
@@ -173,6 +181,27 @@ export const committeeDescriptions = {
       'Build responsive interfaces with reusable components.',
       'Work on website development, UI implementation, API integration, and user-friendly experiences.',
       'Practice Git and GitHub, branches, pull requests, code reviews, and basic UI/UX principles.',
+    ],
+  },
+  EMBEDDED_FIRMWARE: {
+    heading: 'Embedded Firmware Committee',
+    whatWeDo: [
+      'Research and master the Edge AI / TinyML workflow, bridging embedded systems and on-device machine learning.',
+      "Apply that workflow to build the competition's hardware prototype.",
+    ],
+  },
+  EMBEDDED_AI: {
+    heading: 'Embedded AI Committee',
+    whatWeDo: [
+      'Turn real-world problems into intelligent solutions by selecting, adapting, and optimizing AI models for embedded devices.',
+      'Design a competition that challenges participants to bring AI beyond the training environment and into practical applications.',
+    ],
+  },
+  AGENTIC_AI: {
+    heading: 'Agentic AI Committee',
+    whatWeDo: [
+      'Research emerging AI industries and technologies to shape a competition focused on practical AI applications.',
+      'Explore suitable combinations of LLMs, retrieval-augmented generation (RAG), tool calling, and agentic workflows.',
     ],
   },
 }
