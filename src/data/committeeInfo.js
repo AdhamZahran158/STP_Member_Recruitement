@@ -57,6 +57,41 @@ export const committeeGroups = [
 ]
 
 export const committeeDescriptions = {
+  PUBLIC_RELATIONS: {
+    heading: 'Public Relations (PR)',
+    summary: "Responsible for managing STP's external image, communication, and event logistics.",
+    whatWeDo: [
+      'Contact and negotiate with venues.',
+      'Communicate with speakers and guests.',
+      'Handle event permissions and approvals.',
+      'Coordinate on-ground event logistics.',
+      'Maintain relationships with external entities.',
+      'Ensure professional representation of STP.',
+    ],
+  },
+  BUSINESS_DEVELOPMENT: {
+    heading: 'Business Development (BD)',
+    summary: 'Responsible for securing resources, partnerships, and financial support for STP.',
+    whatWeDo: [
+      'Search for potential sponsors and contact companies and brands.',
+      'Prepare sponsorship proposals and packages.',
+      'Negotiate sponsorship deals and secure financial sponsorships.',
+      'Obtain in-kind sponsorships such as food, drinks, gifts, and equipment.',
+      'Build long-term partnerships and maintain sponsor relationships.',
+      'Track sponsorships, budgets, and resources.',
+      'Manage sponsor deliverables and ensure commitments are fulfilled.',
+    ],
+  },
+  ACADEMIC_RELATIONS: {
+    heading: 'Academic Relations (AR)',
+    summary: 'Responsible for building academic relationships and improving the educational value of STP.',
+    whatWeDo: [
+      'Trainers: Find professional trainers and instructors, contact and negotiate with them, and coordinate training sessions.',
+      'Site visits: Arrange technical visits to companies, factories, and organizations to give members real-world industry exposure.',
+      'Competitions: Find and organize competitions, coordinate participation, and connect members with opportunities to showcase their skills.',
+      'Academic partnerships: Build relationships with professionals, companies, and educational institutions.',
+    ],
+  },
   PEOPLE_AND_CULTURE: {
     heading: 'People & Culture (P&C)',
     whatWeDo: [

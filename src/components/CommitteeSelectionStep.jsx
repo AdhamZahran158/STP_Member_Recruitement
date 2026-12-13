@@ -55,6 +55,7 @@ function CommitteePreference({ title, name, value, otherValue, onChange, error }
                         {infoOpen && (
                           <div className="committee-info-panel">
                             <strong>{info?.heading || committee.label}</strong>
+                            {info?.summary && <p>{info.summary}</p>}
                             {info?.workshop && <p><b>Workshop:</b> {info.workshop}</p>}
                             <p><b>What you may do:</b></p>
                             {info?.whatWeDo ? (
