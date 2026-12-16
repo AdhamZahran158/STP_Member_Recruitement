@@ -40,9 +40,9 @@ export const committeeGroups = [
     ],
   },
   {
-    title: 'People and Development (P&D)',
+    title: 'People and Development (HR&D)',
     committees: [
-      { id: 'PEOPLE_AND_CULTURE', label: 'People & Culture (P&C)' },
+      { id: 'PEOPLE_AND_CULTURE', label: 'People & Culture (HR)' },
       { id: 'QUALITY_CONTROL', label: 'Quality Control (QC)' },
     ],
   },
@@ -93,7 +93,7 @@ export const committeeDescriptions = {
     ],
   },
   PEOPLE_AND_CULTURE: {
-    heading: 'People & Culture (P&C)',
+    heading: 'People & Culture (HR)',
     whatWeDo: [
       'Follow up with members and help them.',
       'Conduct interviews with new applicants and help select the right members.',
