@@ -21,7 +21,7 @@ export const committeeGroups = [
     committees: [
       { id: 'STARTUPS', label: 'Startups' },
       { id: 'ROBOTICS', label: 'Robotics' },
-      { id: 'PERSONAL_DEVELOPMENT', label: 'Personal Development' },
+      { id: 'PERSONAL_DEVELOPMENT', label: 'Game-Based Learning (GBL)' },
       { id: 'FILM_MAKING', label: 'Film Making' },
     ],
   },
@@ -176,9 +176,9 @@ export const committeeDescriptions = {
     workshop: 'Robotics & Engineering',
   },
   PERSONAL_DEVELOPMENT: {
-    heading: 'Personal Development Committee',
+    heading: 'Game-Based Learning Committee',
     whatWeDo: [
-      'Work with other committees to include personal development in their workshops.',
+      'Work with other committees to include game-based learning in their workshops.',
       'Design and deliver sessions that build essential skills and values for university life.',
       'Run gamification activities, support moderators, and make learning interactive.',
       'Help students build practical program experience alongside personal skills and readiness for university life.',
